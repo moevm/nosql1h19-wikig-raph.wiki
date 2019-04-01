@@ -1,0 +1,1 @@
+![Wiki Graph Use Case](https://yadi.sk/i/tDEMJmqOwXag_g)
